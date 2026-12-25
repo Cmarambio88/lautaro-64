@@ -1,0 +1,2 @@
+﻿/* Corre una parte de la batería indicada en la dirección: #parte/partes o #parte/partes/etapas/dificultades, por ejemplo #0/4/11,19/1,3 */
+setTimeout(() => { const [k, n, e, d] = location.hash.slice(1).split('/'); if (k === '' || n === undefined) return; const es = e && e.split(',').map(Number), ds = (d || '0,1,2,3,4').split(',').map(Number); Pruebas.parte(+k, +n, es ? i => i === 3 || i >= 5 && i < 110 && es.includes((i - 5) % 21) && ds.includes(Math.floor((i - 5) / 21)) : null); }, 800);
