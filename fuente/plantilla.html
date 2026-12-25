@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Lautaro Joven Libertador de Arauco</title>
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;font-family:Georgia,serif;color:#fff4dc}
+#juego{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}
+#carga,#aviso{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:#180c20}
+#aviso p{max-width:32em;line-height:1.5}#detalle{color:#b8a8b0;font-size:.85em}
+[hidden]{display:none!important}
+#tactil{position:fixed;inset:0;touch-action:none}
+#base{position:absolute;width:104px;height:104px;margin:-52px 0 0 -52px;border:2px solid #e0bc78aa;border-radius:50%;background:#180c2055;opacity:.35;left:max(84px,calc(env(safe-area-inset-left) + 84px));top:calc(100% - 96px);pointer-events:none}
+#base.on{opacity:.9}#bola{position:absolute;left:29px;top:29px;width:46px;height:46px;border-radius:50%;background:#e0bc78cc}
+#tactil button{position:absolute;box-sizing:border-box;border:2px solid #f8e0b0cc;border-radius:50%;color:#fff4dc;font:600 13px Georgia,serif;text-shadow:0 1px 2px #000;padding:0;background:#b85838b8;width:64px;height:64px;touch-action:none}
+#tactil button.on{filter:brightness(1.5)}
+#tactil [data-a=attack]{right:22px;bottom:24px;width:78px;height:78px}#tactil [data-a=ok]{right:112px;bottom:22px;background:#4c8098c0}#tactil [data-a=fijar]{right:30px;bottom:116px;background:#806038c0}#tactil [data-a=horn]{right:104px;bottom:98px;background:#b08830c0;width:56px;height:56px}#tactil [data-a=menu]{right:12px;top:12px;width:52px;height:36px;border-radius:10px;background:#302038c0}
+</style>
+</head>
+<body>
+<canvas id="juego" tabindex="0" aria-label="Lautaro Joven Libertador de Arauco"></canvas>
+<div id="tactil" hidden><div id="base"><div id="bola"></div></div><button data-a="attack">Atacar</button><button data-a="ok" hidden>Hablar</button><button data-a="fijar">Fijar</button><button data-a="horn" hidden>Cuerno</button><button data-a="menu">Menú</button></div>
+<div id="carga">Cargando…</div>
+<div id="aviso" hidden><h1>Este equipo no puede mostrar el juego</h1><p>Lautaro necesita WebGL2, el sistema gráfico 3D del navegador. Actualiza el navegador (o Android System WebView en el teléfono), o activa la aceleración gráfica en su configuración, y vuelve a abrirlo.</p><p id="detalle"></p></div>
+<script>
+'use strict';
+/*CODIGO*/
+</script>
+</body>
+</html>
